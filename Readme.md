@@ -1,4 +1,12 @@
-  | Sample GUI      | Vehicle      |  Cleanliness map
+## FourthBrain MLOps Capstone — Jetson TF → ONNX → TensorRT Pipeline
+
+* **Architecture Specification:** [project_MVP_v0.1.pdf](./project_MVP_v0.1.pdf)
+* **Completion Certificate:** [Andrei_Volodin.pdf](./Andrei_Volodin.pdf) (FourthBrain MLOps Cohort)
+* **Pipeline & Benchmarks:** `testing_model_code/` (TF-to-ONNX conversion, FP16 `trtexec` benchmarking), `docker/` (containerized TF serving), `inputs/` & `outputs/`
+  
+  
+  
+| Sample GUI      | Vehicle      |  Cleanliness map
 |------------|-------------|------------------|
 | <img src="https://github.com/AndreV84/capstone/blob/main/misc/leaves.png" width="250"> | <img src="https://github.com/AndreV84/capstone/blob/main/misc/truck_annotated.png" width="250"> | <img src="https://github.com/AndreV84/capstone/blob/main/misc/map.png" width="250">
   
